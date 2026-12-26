@@ -334,7 +334,8 @@ def _star(x: float, y: float, r: float, fill: str, opacity: float = 1) -> str:
 
 def _pulse_chart(snapshot: dict, p: dict, uid: str = "") -> str:
     weeks = list(snapshot.get("weeks") or [0] * WEEKS)
-    weeks = (weeks + [0] * WEEKS)[-WEEKS:]
+    # Pad older weeks on the left; keep the most recent WEEKS values.
+    weeks = ([0] * WEEKS + weeks)[-WEEKS:]
     maximum = max(weeks) or 1
     x0, bar_w, step, base = 52.0, 18.0, 24.6, 459.0
     parts = [
