@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="82" viewBox="0 0 520 82" role="img" aria-labelledby="title">
+  <title id="title">留下一束信号 · Leave a signal</title>
+  <defs>
+    <linearGradient id="pilll" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1F2B39"/>
+      <stop offset="1" stop-color="#101823"/>
+    </linearGradient>
+    <style><![CDATA[
+.serif { font-family: Georgia, 'Times New Roman', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', serif; }
+.cn { font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif; }
+.cnserif { font-family: 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif; }
+.mono { font-family: Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; }
+.sans { font-family: 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif; }
+.tw { animation: twinkle 4.8s ease-in-out infinite; }
+.tw2 { animation: twinkle 6.6s ease-in-out -2.1s infinite; }
+.tw3 { animation: twinkle 5.7s ease-in-out -3.6s infinite; }
+.glow { animation: breathe 5.5s ease-in-out infinite; }
+@keyframes twinkle { 0%, 100% { opacity: .28; } 50% { opacity: 1; } }
+@keyframes breathe { 0%, 100% { opacity: .45; } 50% { opacity: .85; } }
+@media (prefers-reduced-motion: reduce) { .tw, .tw2, .tw3, .glow { animation: none; } }
+]]></style>
+  </defs>
+  <rect x="1" y="2" width="518" height="76" rx="38" fill="url(#pilll)" stroke="#8F5D20" stroke-opacity=".55" stroke-width="1.2"/>
+  <path d="M 63.0 33.8 C 64.1 38.8 64.2 38.9 69.2 40.0 C 64.2 41.1 64.1 41.2 63.0 46.2 C 61.9 41.2 61.8 41.1 56.8 40.0 C 61.8 38.9 61.9 38.8 63.0 33.8 Z" fill="#F8F2E6" opacity="0.8"/>
+  <text x="88" y="48.5" class="cn" font-size="23" font-weight="600" letter-spacing="1" fill="#F8F2E6">留下一束信号</text>
+  <line x1="246" y1="29" x2="246" y2="51" stroke="#F8F2E6" stroke-opacity=".28" stroke-width="1"/>
+  <text x="263" y="47.5" class="mono" font-size="10.5" letter-spacing="1.8" fill="#F8F2E6">LEAVE A SIGNAL</text>
+  <circle cx="450" cy="40" r="20" fill="#F8F2E6" fill-opacity=".12"/>
+  <path d="M 442 40 H 458 M 451 33 L 458 40 L 451 47" fill="none" stroke="#F8F2E6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
