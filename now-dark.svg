@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="332" viewBox="0 0 1200 332" role="img" aria-labelledby="title desc">
+  <title id="title">此刻 · Now / In Motion</title>
+  <desc id="desc">三个持续运行的频道。输入 Input：保持好奇，读书、拆解好作品，也向每一个有趣的人学习，Always on。输出 Output：把想法做成原型，写代码、做实验，在真实反馈里持续迭代，Iterating。节奏 Rhythm：公开构建，记录过程，让每一步都有迹可循，也让同行的人找到你，In public。</desc>
+  <defs>
+    <linearGradient id="cardd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121B2B"/>
+      <stop offset="1" stop-color="#0B111D"/>
+    </linearGradient>
+    <style><![CDATA[
+.serif { font-family: Georgia, 'Times New Roman', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', serif; }
+.cn { font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif; }
+.cnserif { font-family: 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif; }
+.mono { font-family: Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; }
+.sans { font-family: 'Segoe UI', 'Helvetica Neue', 'Noto Sans', Arial, sans-serif; }
+.tw { animation: twinkle 4.8s ease-in-out infinite; }
+.tw2 { animation: twinkle 6.6s ease-in-out -2.1s infinite; }
+.tw3 { animation: twinkle 5.7s ease-in-out -3.6s infinite; }
+.glow { animation: breathe 5.5s ease-in-out infinite; }
+@keyframes twinkle { 0%, 100% { opacity: .28; } 50% { opacity: 1; } }
+@keyframes breathe { 0%, 100% { opacity: .45; } 50% { opacity: .85; } }
+@media (prefers-reduced-motion: reduce) { .tw, .tw2, .tw3, .glow { animation: none; } }
+]]></style>
+  </defs>
+  <rect x="40" y="6" width="352" height="314" rx="22" fill="url(#cardd)" stroke="#1B2635" stroke-width="1.2"/><rect x="68" y="36" width="52" height="52" rx="16" fill="#E5BF80" fill-opacity=".08" stroke="#E5BF80" stroke-opacity=".34" stroke-width="1.1"/><g transform="translate(94,62) scale(.88)"><g fill="none" stroke="#E5BF80" color="#E5BF80" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M -18 -12 C -10 -15 -3 -13 0 -8 C 3 -13 10 -15 18 -12 V 13 C 10 10 3 12 0 17 C -3 12 -10 10 -18 13 Z"/>
+          <path d="M 0 -8 V 17 M -12 -6 C -8 -5 -5 -4 -3 -3 M -12 -1 C -8 0 -5 1 -3 2 M 5 -3 C 8 -4 11 -5 13 -6 M 5 2 C 8 1 11 0 13 -1" opacity=".7"/>
+        </g></g><text x="136" y="55" class="mono" font-size="11.2" letter-spacing="1.7" fill="#E5BF80">INPUT / 输入</text><text x="136" y="76" class="mono" font-size="9.3" letter-spacing="1.55" fill="#8F9BAD">SIGNAL 01 · LIVE</text><text x="68" y="142" class="cn" font-size="26" font-weight="600" letter-spacing=".5" fill="#F3EEE3">保持好奇</text><text x="68" y="180" class="cn" font-size="15.5" fill="#C6C8CE">读书、拆解好作品，也向每一个</text><text x="68" y="207" class="cn" font-size="15.5" fill="#C6C8CE">有趣的人学习。</text><rect x="68" y="254" width="126" height="30" rx="15" fill="#E5BF80" fill-opacity=".07" stroke="#E5BF80" stroke-opacity=".32" stroke-width="1"/><circle class="glow" cx="86" cy="269" r="3.2" fill="#E5BF80"/><text x="98" y="273.5" class="mono" font-size="10" letter-spacing="1.3" fill="#E5BF80">ALWAYS ON</text><path d="M 342 32 A 28 28 0 0 1 370 60" fill="none" stroke="#E5BF80" stroke-opacity=".28" stroke-width="1.1" stroke-linecap="round"/><circle cx="342" cy="32" r="2" fill="#E5BF80" opacity=".6"/><rect x="424" y="6" width="352" height="314" rx="22" fill="url(#cardd)" stroke="#1B2635" stroke-width="1.2"/><rect x="452" y="36" width="52" height="52" rx="16" fill="#70D6C2" fill-opacity=".08" stroke="#70D6C2" stroke-opacity=".34" stroke-width="1.1"/><g transform="translate(478,62) scale(.88)"><g fill="none" stroke="#70D6C2" color="#70D6C2" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="-19" y="-15" width="38" height="30" rx="6"/>
+          <path d="M -10 -5 L -4 1 L -10 7 M 1 7 H 10"/>
+        </g></g><text x="520" y="55" class="mono" font-size="11.2" letter-spacing="1.7" fill="#70D6C2">OUTPUT / 输出</text><text x="520" y="76" class="mono" font-size="9.3" letter-spacing="1.55" fill="#8F9BAD">SIGNAL 02 · LIVE</text><text x="452" y="142" class="cn" font-size="26" font-weight="600" letter-spacing=".5" fill="#F3EEE3">把想法做成原型</text><text x="452" y="180" class="cn" font-size="15.5" fill="#C6C8CE">写代码、做实验，在真实反馈里</text><text x="452" y="207" class="cn" font-size="15.5" fill="#C6C8CE">持续迭代。</text><rect x="452" y="254" width="126" height="30" rx="15" fill="#70D6C2" fill-opacity=".07" stroke="#70D6C2" stroke-opacity=".32" stroke-width="1"/><circle class="glow" cx="470" cy="269" r="3.2" fill="#70D6C2"/><text x="482" y="273.5" class="mono" font-size="10" letter-spacing="1.3" fill="#70D6C2">ITERATING</text><path d="M 726 32 A 28 28 0 0 1 754 60" fill="none" stroke="#70D6C2" stroke-opacity=".28" stroke-width="1.1" stroke-linecap="round"/><circle cx="726" cy="32" r="2" fill="#70D6C2" opacity=".6"/><rect x="808" y="6" width="352" height="314" rx="22" fill="url(#cardd)" stroke="#1B2635" stroke-width="1.2"/><rect x="836" y="36" width="52" height="52" rx="16" fill="#E5BF80" fill-opacity=".08" stroke="#E5BF80" stroke-opacity=".34" stroke-width="1.1"/><g transform="translate(862,62) scale(.88)"><g fill="none" stroke="#E5BF80" color="#E5BF80" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M -19 1 H -13 L -8 -12 L -2 13 L 4 -8 L 8 4 H 19"/>
+          <circle cx="-19" cy="1" r="1.8" fill="currentColor" stroke="none"/>
+          <circle cx="19" cy="4" r="1.8" fill="currentColor" stroke="none"/>
+        </g></g><text x="904" y="55" class="mono" font-size="11.2" letter-spacing="1.7" fill="#E5BF80">RHYTHM / 节奏</text><text x="904" y="76" class="mono" font-size="9.3" letter-spacing="1.55" fill="#8F9BAD">SIGNAL 03 · LIVE</text><text x="836" y="142" class="cn" font-size="26" font-weight="600" letter-spacing=".5" fill="#F3EEE3">公开构建</text><text x="836" y="180" class="cn" font-size="15.5" fill="#C6C8CE">记录过程，让每一步有迹可循，</text><text x="836" y="207" class="cn" font-size="15.5" fill="#C6C8CE">也让同行的人找到你。</text><rect x="836" y="254" width="126" height="30" rx="15" fill="#E5BF80" fill-opacity=".07" stroke="#E5BF80" stroke-opacity=".32" stroke-width="1"/><circle class="glow" cx="854" cy="269" r="3.2" fill="#E5BF80"/><text x="866" y="273.5" class="mono" font-size="10" letter-spacing="1.3" fill="#E5BF80">IN PUBLIC</text><path d="M 1110 32 A 28 28 0 0 1 1138 60" fill="none" stroke="#E5BF80" stroke-opacity=".28" stroke-width="1.1" stroke-linecap="round"/><circle cx="1110" cy="32" r="2" fill="#E5BF80" opacity=".6"/>
+</svg>
