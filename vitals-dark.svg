@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="552" viewBox="0 0 1200 552" role="img" aria-labelledby="title desc">
   <title id="title">开源星图 · Live Vitals</title>
-  <desc id="desc">实时 GitHub 数据：近 26 周贡献 1，公开仓库 1，星标 0，关注者 0。数据更新于 2026-12-26 10:00 UTC。</desc>
+  <desc id="desc">实时 GitHub 数据：近 26 周贡献 21，公开仓库 1，星标 0，关注者 0。数据更新于 2026-12-26 10:13 UTC。</desc>
   <defs>
     <linearGradient id="bgd" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#080B12"/>
@@ -59,7 +59,7 @@
     </g>
 
     <line x1="52" y1="144" x2="1148" y2="144" stroke="#1B2635" stroke-width="1"/>
-    <text x="52" y="174" class="mono" font-size="10.5" letter-spacing="1.7" fill="#E5BF80">CONTRIBUTIONS</text><text x="51" y="238" class="serif" font-size="68" font-weight="400" fill="url(#goldTextd)">01</text><text x="52" y="266" class="cn" font-size="13" fill="#8F9BAD">近 26 周 · 所有贡献</text><line x1="304" y1="162" x2="304" y2="270" stroke="#1B2635" stroke-width="1"/><text x="324" y="174" class="mono" font-size="10.5" letter-spacing="1.7" fill="#E5BF80">PUBLIC REPOS</text><text x="323" y="238" class="serif" font-size="68" font-weight="400" fill="#F3EEE3">01</text><text x="324" y="266" class="cn" font-size="13" fill="#8F9BAD">公开仓库 · 原创项目</text><line x1="576" y1="162" x2="576" y2="270" stroke="#1B2635" stroke-width="1"/><text x="596" y="174" class="mono" font-size="10.5" letter-spacing="1.7" fill="#E5BF80">STARS EARNED</text><text x="595" y="238" class="serif" font-size="68" font-weight="400" fill="#F3EEE3">00</text><text x="596" y="266" class="cn" font-size="13" fill="#8F9BAD">来自同行的星标</text><line x1="848" y1="162" x2="848" y2="270" stroke="#1B2635" stroke-width="1"/><text x="868" y="174" class="mono" font-size="10.5" letter-spacing="1.7" fill="#E5BF80">FOLLOWERS</text><text x="867" y="238" class="serif" font-size="68" font-weight="400" fill="#F3EEE3">00</text><text x="868" y="266" class="cn" font-size="13" fill="#8F9BAD">一路同行的人</text>
+    <text x="52" y="174" class="mono" font-size="10.5" letter-spacing="1.7" fill="#E5BF80">CONTRIBUTIONS</text><text x="51" y="238" class="serif" font-size="68" font-weight="400" fill="url(#goldTextd)">21</text><text x="52" y="266" class="cn" font-size="13" fill="#8F9BAD">近 26 周 · 所有贡献</text><line x1="304" y1="162" x2="304" y2="270" stroke="#1B2635" stroke-width="1"/><text x="324" y="174" class="mono" font-size="10.5" letter-spacing="1.7" fill="#E5BF80">PUBLIC REPOS</text><text x="323" y="238" class="serif" font-size="68" font-weight="400" fill="#F3EEE3">01</text><text x="324" y="266" class="cn" font-size="13" fill="#8F9BAD">公开仓库 · 原创项目</text><line x1="576" y1="162" x2="576" y2="270" stroke="#1B2635" stroke-width="1"/><text x="596" y="174" class="mono" font-size="10.5" letter-spacing="1.7" fill="#E5BF80">STARS EARNED</text><text x="595" y="238" class="serif" font-size="68" font-weight="400" fill="#F3EEE3">00</text><text x="596" y="266" class="cn" font-size="13" fill="#8F9BAD">来自同行的星标</text><line x1="848" y1="162" x2="848" y2="270" stroke="#1B2635" stroke-width="1"/><text x="868" y="174" class="mono" font-size="10.5" letter-spacing="1.7" fill="#E5BF80">FOLLOWERS</text><text x="867" y="238" class="serif" font-size="68" font-weight="400" fill="#F3EEE3">00</text><text x="868" y="266" class="cn" font-size="13" fill="#8F9BAD">一路同行的人</text>
     <line x1="52" y1="290" x2="1148" y2="290" stroke="#1B2635" stroke-width="1"/>
 
     <text x="52" y="321" class="mono" font-size="11" letter-spacing="1.8" fill="#E5BF80">26-WEEK PULSE / 提交脉冲</text>
@@ -95,21 +95,14 @@
 
     <line x1="712" y1="310" x2="712" y2="486" stroke="#1B2635" stroke-width="1"/>
     <text x="744" y="321" class="mono" font-size="11" letter-spacing="1.8" fill="#E5BF80">LANGUAGES / 语言光谱</text>
-    
-        <g>
-          <circle cx="773" cy="405" r="25" fill="none" stroke="#E5BF80" stroke-opacity=".38" stroke-width="1.2"/>
-          <circle cx="773" cy="405" r="18" fill="none" stroke="#E5BF80" stroke-opacity=".18" stroke-width="1" stroke-dasharray="2 5"/>
-          <path d="M773 390 A15 15 0 0 1 788 405" fill="none" stroke="#70D6C2" stroke-width="1.6" stroke-linecap="round"/>
-          <path d="M 773.0 398.0 C 774.3 403.6 774.4 403.7 780.0 405.0 C 774.4 406.3 774.3 406.4 773.0 412.0 C 771.7 406.4 771.6 406.3 766.0 405.0 C 771.6 403.7 771.7 403.6 773.0 398.0 Z" fill="#E5BF80" opacity="0.9"/>
-          <circle cx="790" cy="392" r="2.2" fill="#70D6C2"/>
-          <text x="812" y="398" class="cnserif" font-size="17" font-weight="600" fill="#F3EEE3">等待第一门语言点亮</text>
-          <text x="812" y="424" class="cn" font-size="12.5" fill="#8F9BAD">当第一段代码被提交，</text>
-          <text x="812" y="445" class="cn" font-size="12.5" fill="#8F9BAD">这里会自动长出你的语言光谱。</text>
-        </g>
-        
+    <circle cx="749" cy="348" r="3.5" fill="#3572A5"/>
+<text x="762" y="352" class="mono" font-size="11" letter-spacing="1.1" fill="#F3EEE3">PYTHON</text>
+<text x="1148" y="352" text-anchor="end" class="mono" font-size="10.5" fill="#8F9BAD">100.0%</text>
+<rect x="744" y="361" width="404" height="6" rx="3" fill="#1B2635"/>
+<rect x="744" y="361" width="404.0" height="6" rx="3" fill="#3572A5"/>
 
     <line x1="52" y1="502" x2="1148" y2="502" stroke="#1B2635" stroke-width="1"/>
-    <text x="52" y="527" class="mono" font-size="9.5" letter-spacing="1.25" fill="#8F9BAD">SOURCE · GITHUB REST   /   UPDATED · 2026-12-26 10:00 UTC   /   CYCLE · DAILY</text>
+    <text x="52" y="527" class="mono" font-size="9.5" letter-spacing="1.25" fill="#8F9BAD">SOURCE · GITHUB GRAPHQL   /   UPDATED · 2026-12-26 10:13 UTC   /   CYCLE · DAILY</text>
     <text x="1148" y="527" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.25" fill="#E5BF80" opacity=".9">TANGTEAMGG / VITALS 1.0</text>
   </g>
 </svg>
