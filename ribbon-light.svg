@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="58" viewBox="0 0 1200 58" role="img" aria-labelledby="title">
+  <title id="title">STAY CURIOUS ✦ MAKE IT REAL ✦ LESS, BUT BETTER ✦ KEEP SHIPPING</title>
+  <defs>
+    <style><![CDATA[.r { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 12.5px; font-weight: 600; letter-spacing: 3px; }]]></style>
+  </defs>
+  <line x1="28" y1="1" x2="1172" y2="1" stroke="#D4C7AF" stroke-opacity=".65" stroke-width="1"/>
+  <line x1="28" y1="57" x2="1172" y2="57" stroke="#D4C7AF" stroke-opacity=".65" stroke-width="1"/>
+  <line x1="132" y1="29" x2="212" y2="29" stroke="#8F5D20" stroke-opacity=".45" stroke-width="1"/>
+  <line x1="988" y1="29" x2="1068" y2="29" stroke="#8F5D20" stroke-opacity=".45" stroke-width="1"/>
+  <text x="600" y="34" text-anchor="middle" class="r"><tspan fill="#8F5D20">STAY CURIOUS</tspan><tspan fill="#167A70" opacity=".8">&#160;&#160;✦&#160;&#160;</tspan><tspan fill="#8F5D20">MAKE IT REAL</tspan><tspan fill="#167A70" opacity=".8">&#160;&#160;✦&#160;&#160;</tspan><tspan fill="#8F5D20">LESS, BUT BETTER</tspan><tspan fill="#167A70" opacity=".8">&#160;&#160;✦&#160;&#160;</tspan><tspan fill="#8F5D20">KEEP SHIPPING</tspan></text>
+  <circle cx="222" cy="29" r="2" fill="#8F5D20" opacity=".7"/>
+  <circle cx="978" cy="29" r="2" fill="#8F5D20" opacity=".7"/>
+</svg>
