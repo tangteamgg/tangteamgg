@@ -1,0 +1,52 @@
+name: Refresh live vitals
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - 'update_vitals.py'
+      - '.github/workflows/profile-vitals.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-vitals-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Refresh the open-source telemetry card
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the garden
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Refresh vitals artwork
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: python update_vitals.py
+
+      - name: Commit refreshed artwork
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- vitals-dark.svg vitals-light.svg; then
+            echo "Vitals are already fresh."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add vitals-dark.svg vitals-light.svg
+          git commit -m "chore: refresh live vitals artwork"
+          git push
