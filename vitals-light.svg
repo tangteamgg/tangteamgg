@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="552" viewBox="0 0 1200 552" role="img" aria-labelledby="title desc">
   <title id="title">开源星图 · Live Vitals</title>
-  <desc id="desc">实时 GitHub 数据：近 26 周贡献 22，公开仓库 1，星标 0，关注者 0。数据更新于 2027-01-01 04:16 UTC。</desc>
+  <desc id="desc">实时 GitHub 数据：近 26 周贡献 22，公开仓库 1，星标 0，关注者 0。数据更新于 2027-01-02 04:05 UTC。</desc>
   <defs>
     <linearGradient id="bgl" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FBF6EC"/>
@@ -104,7 +104,7 @@
 <rect x="744" y="361" width="404.0" height="6" rx="3" fill="#3572A5"/>
 
     <line x1="52" y1="502" x2="1148" y2="502" stroke="#E3D8C4" stroke-width="1"/>
-    <text x="52" y="527" class="mono" font-size="9.5" letter-spacing="1.25" fill="#6E6A5F">SOURCE · GITHUB GRAPHQL   /   UPDATED · 2027-01-01 04:16 UTC   /   CYCLE · DAILY</text>
+    <text x="52" y="527" class="mono" font-size="9.5" letter-spacing="1.25" fill="#6E6A5F">SOURCE · GITHUB GRAPHQL   /   UPDATED · 2027-01-02 04:05 UTC   /   CYCLE · DAILY</text>
     <text x="1148" y="527" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.25" fill="#8F5D20" opacity=".9">TANGTEAMGG / VITALS 1.0</text>
   </g>
 </svg>
